@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MuneshReddy Portfolio Website</title>
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/nomalize/7.0.0/normalize.min.css">
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"
+        integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />
+        <link rel="stylesheet" 
+        href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" 
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+
+        <!-- Fonts from google fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans
+        +Pro:300,900&display=swap" rel="stylesheet">
+
+        <!-- Link css file -->
+        <link rel="stylesheet" href="css/style.css">
+
+
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="img/Munesh Reddy logo.png" alt="">
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="index.html#services" class="nav__link">My Services</a></li>
+                    <li class="nav__item"><a href="index.html#about" class="nav__link">About me</a></li>
+                    <li class="nav__item"><a href="index.html#work" class="nav__link">My Work</a></li>
+                    <li class="nav__item"><a href="index.html#certificates" class="nav__link">My Certificates</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        
+        <section class="intro">
+            <h1 class="section__title section__title--intro">
+                <strong>Project 09</strong> AI Agents
+            </h1>
+            <p class="section__subtitle section__subtitle--intro">AI Structural Assistant</p>
+            <img src="img/Border (10).png" alt="" class="intro__img">
+        </section>
+
+        <div class="portfolio-item-individual">
+            <p>
+                <strong>From Vacations to Structures</strong><br>
+                A vacation planner today, a structural design assistant tomorrow
+            </p>
+            <p>
+                Engineering is changing, and I want to help shape that change instead of watching it happen. I recently
+                studied how modern AI systems work, with the aim of building a tool that can take an architectural plan
+                and produce a complete set of structural drawings and computations. This page follows that journey:
+                what I learned, what I've built so far, and where it's heading.
+            </p>
+            <img src="img/ai2.png" alt="[Overview diagram or screenshot of the AI project]" >
+            <p>
+                <strong>What I've learned.</strong> I started with how large language models (LLMs) work and what they
+                can and can't do. I then studied how an AI system remembers: short-term memory, which holds the current
+                conversation, and long-term memory, which stores information the system can recall later. After that I
+                moved on to agentic AI, where an LLM doesn't just answer a question but plans a series of steps, calls
+                tools and completes a task. I've also learned the frameworks that make this practical, including
+                Semantic Kernel and Azure AI, which let a developer connect an LLM to memory, plugins and external tools.
+            </p>
+            <img src="img/ai1.png" alt="[Screenshot of the vacation planning bot]" >
+            <p>
+                <strong>The first build: a vacation planner.</strong> To make the ideas concrete, I built a bot that plans
+                vacations. [Describe what it does, for example: you tell it where you want to go, your budget and dates,
+                and it suggests a plan.] [Add one or two sentences on how it works and which tools you used, such as
+                Semantic Kernel, Azure AI, plugins or memory.] A vacation planner is a good test case, because planning
+                involves many small decisions that depend on each other, which is exactly what an agent has to handle.
+            </p>
+            <p>
+                Building it taught me the lessons I'll need later: how to break a large task into steps, how to give
+                the agent the right tools, how to make it remember what matters, and how to check its output instead of
+                trusting it blindly. [Add anything specific you ran into, such as a problem you solved or a surprising result.]
+            </p>
+            <p>
+                <strong>The target: a structural design assistant.</strong> My next goal is a tool that works from an
+                architectural plan to a full set of structural drawings and calculations. A structural package follows a
+                clear process, which makes it a good fit for an agent. My plan is to build it in stages:
+            </p>
+            <p>
+                1. Read the architectural plans and pull out the key information, such as the layout, spans, walls and
+                floor levels.<br>
+                2. Work out the loads and the structural system, using the relevant Australian Standards.<br>
+                3. Run the member and footing calculations with proper checks.<br>
+                4. Produce the structural drawings and schedules.<br>
+                5. Flag every result for review by an engineer.
+            </p>
+            <p>
+                That last step matters most. I see this tool as an assistant that speeds up routine work, not a
+                replacement for engineering judgement. Every number and drawing still needs to be checked by a qualified
+                engineer, and building that review step into the design from the start is part of doing it responsibly.
+            </p>
+            <p>
+                This is a work in progress, and I'll keep adding to this page as the project develops. [Add a line about
+                what you're working on next, for example the first step you're building or a link to the code on GitHub.]
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <a href="mailto:muneshreddyc@gmail.com" class="footer__link">muneshreddyc@gmail.com</a>
+            <ul class="social-list">
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://instagram.com/muneshreddyc?utm_medium=copy_link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://www.facebook.com/munesh.reddy.777">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="http://linkedin.com/in/munesh-reddy-51789322a">
+                        <i class="fab fa-linkedin-in"></i>  
+                    </a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://twitter.com">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>
+            </ul>
+        </footer>
+
+        <script src="js/index.js"> </script>
+
+    </body>
+</html>

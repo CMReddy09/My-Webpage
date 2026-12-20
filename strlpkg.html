@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MuneshReddy Portfolio Website</title>
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/nomalize/7.0.0/normalize.min.css">
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"
+        integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />
+        <link rel="stylesheet" 
+        href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" 
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+
+        <!-- Fonts from google fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans
+        +Pro:300,900&display=swap" rel="stylesheet">
+
+        <!-- Link css file -->
+        <link rel="stylesheet" href="css/style.css">
+
+
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="img/Munesh Reddy logo.png" alt="">
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="index.html#services" class="nav__link">My Services</a></li>
+                    <li class="nav__item"><a href="index.html#about" class="nav__link">About me</a></li>
+                    <li class="nav__item"><a href="index.html#work" class="nav__link">My Work</a></li>
+                    <li class="nav__item"><a href="index.html#certificates" class="nav__link">My Certificates</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        
+        <section class="intro">
+            <h1 class="section__title section__title--intro">
+                <strong>Project 1</strong> Residential Building
+            </h1>
+            <p class="section__subtitle section__subtitle--intro">Structural Design</p>
+            <img src="img/Border.png" alt="" class="intro__img">
+        </section>
+
+        <div class="portfolio-item-individual">
+            <p>
+                <strong>Dual Occupancy Structural Package</strong>
+            </p>
+            <p>
+                Self-directed project · Two-storey residential · South-eastern Melbourne
+            </p>
+            <p>
+                A self-directed structural design for a proposed two-storey dual occupancy, with the two dwellings
+                mirrored about a central party wall. Working from architectural drawings, I produced the structural
+                design and documentation for the waffle raft slab, first-floor and wall framing, wall bracing,
+                articulation joints and member connections.
+            </p>
+            <p>
+                The site is classified Class P, with recent demolition and about 300 mm of fill. No geotechnical report
+                was available, so I designed this as a preliminary package assuming Class H2 surface movement. That called
+                for a founding depth closer to 400 mm rather than the 300 mm minimum, keeping the design on the safe side
+                until a soil report can confirm it. Loads and wind (N2 region, 40 m/s ultimate) follow the Australian
+                Standards: AS/NZS 1170, AS 4055, AS 2870, AS 3600, AS 1684, AS 4100 and the NCC.
+            </p>
+        
+            <!-- IMAGE 1: ground floor plan + waffle slab detail (sheet S02) -->
+            <img src="img/strlpkg_floorplan.png" alt="Ground floor plan and waffle raft slab detail with articulation joints">
+            <p>
+                <strong>Waffle raft slab and footings.</strong> A 400 mm-deep waffle raft slab sits on compacted packing
+                sand and a polythene membrane, with an SL82 top mesh, edge beams and internal ribs. The notes set the
+                minimum founding depth and the embedment into natural clay. The plan also marks the articulation joints
+                positioned around the masonry veneer to control cracking from slab and wall movement.
+            </p>
+        
+            <!-- IMAGE 2: first floor framing and bracing plan (sheet S03) -->
+            <img src="img/strlpkg_ffloorplan.png" alt="First floor framing plan with wall bracing and member marks">
+            <p>
+                <strong>Framing and bracing.</strong> The first floor uses MGP10 timber beams and studs with steel PFC
+                beams, SHS columns and cantilevers up to 800 mm. Wall bracing combines tensioned strap bracing (WB1) and
+                plywood sheet bracing (WB2) to resist wind loads. Roof trusses, girder trusses and Posi-strut floor joists
+                are designed by their suppliers, and I designed the supporting beams, columns, bracing and connections.
+            </p>
+        
+            <!-- IMAGE 3: bracing and wall base details (sheet S01) -->
+            <img src="img/strlpkg_bracing.png" alt="Strap bracing, plywood bracing">
+            <p>
+                Bracing is detailed down to its fixings: strap and plywood bracing patterns, and stud wall bases anchored
+                to the concrete slab at every second stud.
+            </p>
+        
+            <!-- IMAGE 4: typical connection details (sheet S06) -->
+            <img src="img/strlpkg_typical.png" alt="Steel beam, column and timber connection details">
+            <p>
+                <strong>Connections.</strong> Typical details cover steel to steel, timber to steel and timber to timber
+                connections, SHS column base plates, truss and rafter tie-downs, and Posi-strut to steel beam supports,
+                so builders have a clear load path from roof to footing.
+            </p>
+        
+            <!-- IMAGE 5: Structural Toolkit output for beam 1B21/1B22 -->
+            <img src="img/strlpkg_comps.png" alt="Structural Toolkit output for a 150x75 PFC propped beam with an 800 mm cantilever">
+            <p>
+                <strong>Featured calculation: propped steel beam 1B21/1B22.</strong> This 150x75 PFC (G300) beam spans
+                3,000 mm and cantilevers 800 mm past the right support, at 600 mm centres. It carries floor, wall and
+                roof loads (2.07 kN/m dead, 1.45 kN/m live) plus a point load at the cantilever tip from a supported beam
+                (4.7 kN dead, 6.6 kN live). The factored hogging moment over the support is 13.9 kNm against a 33.8 kNm
+                capacity (utilisation 0.41), shear is 0.12, and the total tip deflection is L/182.
+            </p>
+            <p>
+                The cantilever drives the design: the sagging moment in the main span is only 0.6 kNm, and the span even
+                lifts slightly. About 93% of the factored reaction goes to the right support (30.8 kN against 2.3 kN on
+                the left), so the column or stud pack beneath it carries a large concentrated load. Lateral buckling also
+                matters, with an effective length of 4,000 mm reducing the span's moment capacity from 37.2 kNm to
+                20.4 kNm. Stiffness is the closest check, so deflection governs over strength.
+            </p>
+            <p>
+                <strong>Looking ahead.</strong> Because the design is preliminary, the next step depends on the
+                geotechnical report. If it calls for deeper founding, the slab can be supported on bored piers or screw
+                piles, with the beams redesigned to rest on them and the piers designed in RAPT.
+            </p>
+            <p>
+                Tools: Structural Toolkit, SpaceGASS (portal member stability) and AutoCAD.
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <a href="mailto:muneshreddyc@gmail.com" class="footer__link">muneshreddyc@gmail.com</a>
+            <ul class="social-list">
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://instagram.com/muneshreddyc?utm_medium=copy_link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://www.facebook.com/munesh.reddy.777">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="http://linkedin.com/in/munesh-reddy-51789322a">
+                        <i class="fab fa-linkedin-in"></i>  
+                    </a>
+                </li>
+                <li class="social-list__item">
+                    <a class="social-list__link" href="https://twitter.com">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>
+            </ul>
+        </footer>
+
+        <script src="js/index.js"> </script>
+
+    </body>
+</html>
